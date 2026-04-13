@@ -42,7 +42,7 @@ communes <- c("Luxembourg",
               "Schengen",
               "Wincrange")
 
-# Luxembourg
+# THis script analyses housing data for Luxembourg
 
 filtered_data <- commune_level_data %>%
   filter(locality == communes[1])
